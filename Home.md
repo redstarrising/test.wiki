@@ -1,1 +1,1 @@
-[yo](<a onmouseover="alert('hey!')" href="#">read this!</a>)
+[hmm](<a href="http://google.com" onclick="alert(document.cookie)">)
