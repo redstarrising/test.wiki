@@ -1,1 +1,1 @@
-[test]( <///style///><span %2F onmousemove='alert&lpar;1&rpar;'>SPAN)
+[test](<a/href="javascript:&#13; javascript:prompt(1)"><input type="X">)
