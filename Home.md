@@ -1,1 +1,1 @@
-![](<img src=”x” onerror=alert(1)>)Welcome to the test wiki!
+[yo](<a onmouseover="alert('hey!')" href="#">read this!</a>)
