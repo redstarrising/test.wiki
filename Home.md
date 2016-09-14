@@ -1,1 +1,1 @@
-[hmm](<a href="http://google.com" onclick="alert(document.cookie)">)
+[test](<script ~~~>alert(0%0)</script ~~~>)
