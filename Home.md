@@ -1,1 +1,1 @@
-[test](<script ~~~>alert(0%0)</script ~~~>)
+[test]( <///style///><span %2F onmousemove='alert&lpar;1&rpar;'>SPAN)
